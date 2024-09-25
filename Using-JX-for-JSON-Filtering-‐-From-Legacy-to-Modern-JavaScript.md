@@ -78,7 +78,7 @@ x.dragons.filter(dragon => dragon.family === "Metallic");
 <h2>Why Use <code>.js</code> Files for Filters?</h2>
 <p>Rather than writing filters directly in the command line (where escaping characters can be a headache across different terminals like Windows Command Prompt, PowerShell, or Linux Bash), you can store your filters in <code>.js</code> files. This eliminates the need for dealing with terminal-specific quirks, making it easier to run your filters consistently across environments. For example, to run a filter, you simply:</p>
 
-<pre><code>jx filter-4.js tests/data/dragons.json</code></pre>
+<pre><code>jx -f filter-4.js tests/data/dragons.json</code></pre>
 
 <p>This command executes your one-line filter from a file, simplifying the process regardless of the terminal or operating system you're working with.</p>
 
